@@ -71,6 +71,8 @@ The full write-ups, with the problem, key decisions, trade-offs and results, are
 
 **Architecture:** multi-tenancy · microservices · event-driven design · circuit breaker · clean architecture
 
+**AI-assisted development:** Claude Code
+
 ---
 
 ## 🎓 Education & certifications
