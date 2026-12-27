@@ -28,7 +28,7 @@ I build the payment systems behind the checkout: settlement engines, payouts, ga
 
 The full write-ups, with the problem, key decisions, trade-offs and results, are on [my site](https://ahmed-aesoliman.com/work). Client names stay confidential.
 
-- **[Merchant Management System](https://ahmed-aesoliman.com/work/merchant-management-system)**: a platform where payment providers onboard merchants, run KYB checks, take card payments and settle with merchants. *In production at 2 fintech companies in Egypt.*
+- **[Merchant Management System](https://ahmed-aesoliman.com/work/merchant-management-system)**: a platform where payment providers onboard merchants, run KYB checks, take card payments and settle with merchants. *In production at fintech companies in Egypt.*
 - **[Payout system with a tamper-evident ledger](https://ahmed-aesoliman.com/work/payout-management-system)**: one-time, scheduled and recurring payouts from company wallets, recorded in a hash-chained ledger where any direct database edit is detected. *Not yet in production.*
 - **[Payment orchestration with automatic failover](https://ahmed-aesoliman.com/work/payment-orchestration-layer)**: one payment flow over four gateways. Each payment is routed by plan, and unhealthy gateways are parked by a circuit breaker. *In production for about 3 years.*
 - **[Unified Services Sync System](https://ahmed-aesoliman.com/work/unified-services-sync-system)**: an adapter-based sync engine that merges two separate fintech systems into one dashboard. *In use by a fintech client.*
